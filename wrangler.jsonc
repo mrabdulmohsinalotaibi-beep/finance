@@ -1,0 +1,13 @@
+{
+  "name": "athat-finance",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public"
+  },
+  "routes": [
+    {
+      "pattern": "finance.athat.app",
+      "custom_domain": true
+    }
+  ]
+}
